@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dashboard — TutorBridge</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">Tutor<span>Bridge</span></div>
+    <div><a href="index.html" class="btn small secondary">Home</a></div>
+  </div>
+
+  <div class="wrap">
+    <h2 id="class-heading">All classes</h2>
+    <p class="muted" id="class-sub">Classes and lessons Claude has drafted for you. Click a lesson to review, edit and publish it.</p>
+
+    <div id="class-selector"></div>
+
+    <p class="section-title" id="lessons-title" style="display:none;">Lessons</p>
+    <ul class="lesson-list" id="lesson-list"></ul>
+
+    <div id="lesson-detail"></div>
+  </div>
+
+  <script src="md.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

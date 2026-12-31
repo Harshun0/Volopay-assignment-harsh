@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>TutorBridge — Claude drafts the lesson. You teach it.</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="topbar">
+    <div class="brand">Tutor<span>Bridge</span></div>
+    <div>
+      <a href="dashboard.html" class="btn small secondary">Tutor dashboard</a>
+    </div>
+  </div>
+
+  <div class="hero">
+    <h1>Claude drafts the lesson.<br/>You teach it.</h1>
+    <p class="lead">
+      Tell Claude what to teach next. It writes the lesson and the quiz, and sends them straight
+      into your TutorBridge dashboard. You tweak the wording, hit publish, and your students see
+      it instantly — auto-graded, no AI running inside TutorBridge itself.
+    </p>
+    <a href="dashboard.html" class="btn">Open my dashboard</a>
+    <a href="#how" class="btn secondary">How it connects to Claude</a>
+  </div>
+
+  <div class="wrap">
+    <div class="grid3" id="how">
+      <div class="card step-card">
+        <h3>1. Ask Claude</h3>
+        <p>In your own Claude chat: "Write a lesson on fractions for Grade 5, with a 5-question quiz." Claude does the thinking — on your Claude plan, not ours.</p>
+      </div>
+      <div class="card step-card">
+        <h3>2. It lands as a draft</h3>
+        <p>The lesson and quiz appear in your TutorBridge dashboard as a draft. Nothing is visible to students yet.</p>
+      </div>
+      <div class="card step-card">
+        <h3>3. You edit and publish</h3>
+        <p>Fix a phrase, tweak an answer option, then publish. It's instantly live on your class's student page — graded automatically, tracked in your gradebook.</p>
+      </div>
+    </div>
+
+    <p class="section-title">Why not just paste Claude's answer into a doc?</p>
+    <div class="card">
+      <p>
+        Claude can write a brilliant lesson in seconds — but it can't keep a live page running for
+        your students after the chat window closes, can't auto-grade a quiz, can't keep a gradebook,
+        and can't give you a dashboard to fix a typo before 30 students see it. That's what
+        TutorBridge is for. We don't run any AI ourselves — your own Claude (or ChatGPT) plan pays
+        for the thinking. We just host, serve and grade.
+      </p>
+    </div>
+
+    <p class="section-title">Connect Claude to TutorBridge</p>
+    <div class="card">
+      <p class="muted">In Claude, add a custom connector pointing at this server's MCP endpoint:</p>
+      <div class="copy-box" id="mcp-url">loading…</div>
+      <p class="muted" style="margin-top:12px;">
+        Once connected, just ask Claude to draft a lesson for any class — it will show up in your
+        <a href="dashboard.html">dashboard</a> as a draft, ready to review.
+      </p>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('mcp-url').textContent = location.origin + '/mcp';
+  </script>
+</body>
+</html>

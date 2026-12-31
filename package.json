@@ -1,0 +1,17 @@
+{
+  "name": "tutorbridge",
+  "version": "1.0.0",
+  "description": "Claude drafts lessons and quizzes via MCP; tutors review, edit and publish them to a live student portal. No AI inside the app itself.",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "better-sqlite3": "^11.3.0",
+    "express": "^4.21.0",
+    "zod": "^3.23.8"
+  }
+}
