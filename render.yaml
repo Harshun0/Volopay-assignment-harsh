@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: tutorbridge
+    env: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    disk:
+      name: tutorbridge-data
+      mountPath: /opt/render/project/src/data
+      sizeGB: 1
+    envVars:
+      - key: DB_PATH
+        value: /opt/render/project/src/data/tutorbridge.db
