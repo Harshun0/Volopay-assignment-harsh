@@ -6,6 +6,11 @@ const { handleMcpRequest } = require('./mcp');
 const app = express();
 app.use(express.json({ limit: '2mb' }));
 
+// --- Health check (for uptime monitors; keeps the free-tier instance from sleeping) ---
+app.get('/health', (req, res) => {
+  res.status(200).json({ status: 'ok' });
+});
+
 // --- MCP endpoint (this is what Claude connects to) ---
 app.post('/mcp', handleMcpRequest);
 app.get('/mcp', (req, res) => {
