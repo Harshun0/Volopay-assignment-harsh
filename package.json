@@ -4,6 +4,9 @@
   "description": "Claude drafts lessons and quizzes via MCP; tutors review, edit and publish them to a live student portal. No AI inside the app itself.",
   "main": "server.js",
   "type": "commonjs",
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "start": "node server.js",
     "dev": "node server.js"
